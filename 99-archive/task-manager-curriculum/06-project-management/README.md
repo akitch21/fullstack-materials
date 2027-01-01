@@ -18,11 +18,11 @@
 
 要件定義・関係DB・責務分離・トランザクション
 
-- [requirements-design](../../08-software-engineering/requirements-design/README.md)
-- [architecture](../../08-software-engineering/architecture/README.md)
-- [database-design](../../05-database/database-design/README.md)
-- [transaction](../../05-database/transaction/README.md)
-- [authentication](../../07-security/authentication/README.md)
+- [requirements-design](../../../08-software-engineering/requirements-design/README.md)
+- [architecture](../../../08-software-engineering/architecture/README.md)
+- [database-design](../../../05-database/database-design/README.md)
+- [transaction](../../../05-database/transaction/README.md)
+- [authentication](../../../07-security/authentication/README.md)
 
 ## 実装の流れ
 

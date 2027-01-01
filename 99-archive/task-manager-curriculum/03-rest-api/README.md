@@ -18,9 +18,9 @@
 
 HTTP・REST・FastAPI・入力検証
 
-- [networking](../../06-infrastructure/networking/README.md)
-- [api-design](../../04-backend/api-design/README.md)
-- [fastapi](../../04-backend/fastapi/README.md)
+- [networking](../../../06-infrastructure/networking/README.md)
+- [api-design](../../../04-backend/api-design/README.md)
+- [fastapi](../../../04-backend/fastapi/README.md)
 
 ## 実装の流れ
 

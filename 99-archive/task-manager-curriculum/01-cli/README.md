@@ -18,10 +18,10 @@
 
 Python・基本文法・データ構造・Git
 
-- [programming](../../02-fundamentals/programming/README.md)
-- [data-structures](../../02-fundamentals/data-structures/README.md)
-- [python](../../04-backend/python/README.md)
-- [git](../../08-software-engineering/git/README.md)
+- [programming](../../../02-fundamentals/programming/README.md)
+- [data-structures](../../../02-fundamentals/data-structures/README.md)
+- [python](../../../04-backend/python/README.md)
+- [git](../../../08-software-engineering/git/README.md)
 
 ## 実装の流れ
 

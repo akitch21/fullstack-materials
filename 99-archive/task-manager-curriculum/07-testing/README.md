@@ -18,9 +18,9 @@
 
 単体・結合・E2E・回帰テスト
 
-- [testing](../../08-software-engineering/testing/README.md)
-- [web-security](../../07-security/web-security/README.md)
-- [transaction](../../05-database/transaction/README.md)
+- [testing](../../../08-software-engineering/testing/README.md)
+- [web-security](../../../07-security/web-security/README.md)
+- [transaction](../../../05-database/transaction/README.md)
 
 ## 実装の流れ
 

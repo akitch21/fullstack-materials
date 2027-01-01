@@ -18,10 +18,10 @@
 
 CI/CD・ログ・監視・バックアップ・性能
 
-- [ci-cd](../../06-infrastructure/ci-cd/README.md)
-- [observability](../../06-infrastructure/observability/README.md)
-- [performance](../../05-database/performance/README.md)
-- [team-development](../../08-software-engineering/team-development/README.md)
+- [ci-cd](../../../06-infrastructure/ci-cd/README.md)
+- [observability](../../../06-infrastructure/observability/README.md)
+- [performance](../../../05-database/performance/README.md)
+- [team-development](../../../08-software-engineering/team-development/README.md)
 
 ## 実装の流れ
 

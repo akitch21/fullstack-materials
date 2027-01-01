@@ -18,10 +18,10 @@
 
 ファイル操作・SQL・PostgreSQL・DB設計
 
-- [sql](../../05-database/sql/README.md)
-- [database-design](../../05-database/database-design/README.md)
-- [postgresql](../../05-database/postgresql/README.md)
-- [transaction](../../05-database/transaction/README.md)
+- [sql](../../../05-database/sql/README.md)
+- [database-design](../../../05-database/database-design/README.md)
+- [postgresql](../../../05-database/postgresql/README.md)
+- [transaction](../../../05-database/transaction/README.md)
 
 ## 実装の流れ
 

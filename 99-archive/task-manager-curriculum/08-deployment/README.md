@@ -18,10 +18,10 @@
 
 Docker・Compose・クラウド・TLS・秘密情報管理
 
-- [docker](../../06-infrastructure/docker/README.md)
-- [cloud-aws](../../06-infrastructure/cloud-aws/README.md)
-- [networking](../../06-infrastructure/networking/README.md)
-- [secure-development](../../07-security/secure-development/README.md)
+- [docker](../../../06-infrastructure/docker/README.md)
+- [cloud-aws](../../../06-infrastructure/cloud-aws/README.md)
+- [networking](../../../06-infrastructure/networking/README.md)
+- [secure-development](../../../07-security/secure-development/README.md)
 
 ## 実装の流れ
 

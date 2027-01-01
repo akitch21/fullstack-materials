@@ -18,10 +18,10 @@
 
 セッションまたはトークン・パスワードハッシュ・権限管理
 
-- [authentication](../../07-security/authentication/README.md)
-- [web-security](../../07-security/web-security/README.md)
-- [secure-development](../../07-security/secure-development/README.md)
-- [database-design](../../05-database/database-design/README.md)
+- [authentication](../../../07-security/authentication/README.md)
+- [web-security](../../../07-security/web-security/README.md)
+- [secure-development](../../../07-security/secure-development/README.md)
+- [database-design](../../../05-database/database-design/README.md)
 
 ## 実装の流れ
 

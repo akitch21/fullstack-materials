@@ -18,10 +18,10 @@ Reactの一覧・登録・編集・完了操作を既存APIに接続する。読
 
 HTML・CSS・JavaScript・TypeScript・React
 
-- [web-basics](../../03-frontend/web-basics/README.md)
-- [javascript](../../03-frontend/javascript/README.md)
-- [typescript](../../03-frontend/typescript/README.md)
-- [react](../../03-frontend/react/README.md)
+- [web-basics](../../../03-frontend/web-basics/README.md)
+- [javascript](../../../03-frontend/javascript/README.md)
+- [typescript](../../../03-frontend/typescript/README.md)
+- [react](../../../03-frontend/react/README.md)
 
 ## 実装の流れ
 
