@@ -7,4 +7,4 @@
 - [Concept・Tutorial](lesson-template.md)
 - [演習](exercise-template.md)
 - [解答・解説](solution-template.md)
-- [実践開発課題](project-template.md)
+- [段階別の実践開発課題](project-template.md)

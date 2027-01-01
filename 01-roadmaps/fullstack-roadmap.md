@@ -4,29 +4,25 @@
 
 ## ゴール
 
-Webアプリの要件を整理し、フロントエンド・API・データベースを設計し、テスト・公開・運用まで一通り自力で行えるようになる。
+CLIタスク管理ツールを起点に、チームで利用できるプロジェクト管理サービスを1つのアプリとして設計・実装・運用する。
 
-## 推奨する主ルート
+主ルートはPython → PostgreSQL → FastAPI → TypeScript/React → Docker・クラウド。技術を一度に導入せず、各段階で前のアプリに機能を追加する。
 
-React（TypeScript） + FastAPI（Python） + PostgreSQL + Docker を最初の技術スタックとする。言語やクラウドを増やすより、1つのアプリを最後まで完成させることを優先する。代替ルート（Java/Spring Boot、Node.js/NestJSなど）は主ルートで学んだ概念を別の技術で応用する。
-
-| 段階 | 学習テーマ | 到達基準・成果物 |
+| Stage | 追加する技術 | 段階の到達基準 |
 | --- | --- | --- |
-| 1 基礎 | [プログラミング](../02-fundamentals/programming/README.md)、[Git](../08-software-engineering/git/README.md)、[Linux](../06-infrastructure/linux/README.md) | CLIを作成しGitで管理できる |
-| 2 Web | [ネットワーク](../06-infrastructure/networking/README.md)、[Web基礎](../03-frontend/web-basics/README.md)、[JavaScript](../03-frontend/javascript/README.md)、[TypeScript](../03-frontend/typescript/README.md) | HTTP通信を説明しフォームからAPIを呼べる |
-| 3 データ | [SQL](../05-database/sql/README.md)、[DB設計](../05-database/database-design/README.md)、[PostgreSQL](../05-database/postgresql/README.md) | ER図と制約を設計しデータを取得・更新できる |
-| 4 API | [Python](../04-backend/python/README.md)、[API設計](../04-backend/api-design/README.md)、[FastAPI](../04-backend/fastapi/README.md) | DBを利用するCRUD APIと異常系を実装できる |
-| 5 統合 | [React](../03-frontend/react/README.md)、[Docker](../06-infrastructure/docker/README.md) | 画面・API・DBを接続したToDoアプリを再現可能に起動できる |
-| 6 品質・安全性 | [認証・認可](../07-security/authentication/README.md)、[Webセキュリティ](../07-security/web-security/README.md)、[テスト](../08-software-engineering/testing/README.md) | アクセス制御と正常・異常系を検証できる |
-| 7 公開・運用 | [クラウド](../06-infrastructure/cloud-aws/README.md)、[CI/CD](../06-infrastructure/ci-cd/README.md)、[監視](../06-infrastructure/observability/README.md) | テストを自動化し、権限・費用・ログを考えて公開できる |
-| 8 発展 | [設計](../08-software-engineering/architecture/README.md)、[トランザクション](../05-database/transaction/README.md)、[性能](../05-database/performance/README.md) | 要件と制約に応じて既存アプリを改善できる |
+| [01 CLIタスク管理](../09-projects/01-cli/README.md) | Python・基本文法・データ構造・Git | 端末操作でCRUD相当の処理が動き、関数単位の検証ができる。終了時のデータ消失はこの段階では仕様。 |
+| [02 データの永続化](../09-projects/02-persistence/README.md) | ファイル操作・SQL・PostgreSQL・DB設計 | 再起動後もタスクが残る。DB制約が不正データを拒否し、読み書きエラーが適切に扱われる。 |
+| [03 REST APIの実装](../09-projects/03-rest-api/README.md) | HTTP・REST・FastAPI・入力検証 | HTTPでCRUDができ、存在しないID・不正入力に適切な応答が返る。APIが既存DBを使用する。 |
+| [04 Web画面の追加](../09-projects/04-web-interface/README.md) | HTML・CSS・JavaScript・TypeScript・React | 画面・API・PostgreSQLのデータが一致し、更新後も正しく表示される。エラー時の状態が分かる。 |
+| [05 認証・認可](../09-projects/05-authentication/README.md) | セッションまたはトークン・パスワードハッシュ・権限管理 | ログイン・ログアウトができ、他ユーザーのタスクへ閲覧・更新・削除でアクセスできない。平文パスワードを保存しない。 |
+| [06 プロジェクト・チーム管理と設計改善](../09-projects/06-project-management/README.md) | 要件定義・関係DB・責務分離・トランザクション | メンバーが権限のあるプロジェクトのタスクだけを操作できる。別プロジェクトへの情報漏えいがなく、既存の操作も維持される。 |
+| [07 テストと品質保証](../09-projects/07-testing/README.md) | 単体・結合・E2E・回帰テスト | 主要な正常系・異常系・権限違反を自動検証できる。隔離されたテストデータから何度でも実行できる。 |
+| [08 コンテナ化とデプロイ](../09-projects/08-deployment/README.md) | Docker・Compose・クラウド・TLS・秘密情報管理 | READMEに沿って起動できる。テスト・権限・秘密情報・TLS・費用の確認が済んだ環境で公開でき、DBは不要に外部公開しない。 |
+| [09 運用・継続改善](../09-projects/09-operations/README.md) | CI/CD・ログ・監視・バックアップ・性能 | 変更を検証してリリースでき、架空の障害を検知し復旧できる。性能改善の効果を計測し説明できる。 |
 
-## 実践マイルストーン
+## 進行方針
 
-- [CLIタスク管理](../09-projects/01-task-cli/README.md)
-- [ToDo Webアプリ](../09-projects/02-todo-web/README.md)
-- [認証付き家計簿](../09-projects/03-expense-tracker/README.md)
-- [ECサイト](../09-projects/04-ecommerce/README.md)
-- [データ分析基盤](../09-projects/05-data-pipeline/README.md)
-
-すべての専門トピックを終えてから開発する必要はない。段階ごとに成果物を作って、不足した知識を必要に応じて補う。
+- Stage 01のアプリをStage 09まで継承し、毎段階で動作確認できる成果物を保持する。
+- テスト・安全性・Gitは最初から必要な範囲で実践し、Stage 07以降で体系的に強化する。
+- 技術別リファレンスは理解に必要なものだけ参照する。別言語・フレームワークは本編完了後の発展とする。
+- 最終成果物の目標・対象範囲は[共通アプリケーション仕様](../09-projects/application-spec.md)を参照する。

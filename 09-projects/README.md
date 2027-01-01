@@ -1,15 +1,26 @@
-# 実践プロジェクト
+# 実践カリキュラム：プロジェクト管理サービス
 
-[教材トップ](../README.md) / [学習ロードマップ](../01-roadmaps/fullstack-roadmap.md)
+[教材トップ](../README.md) / [全体ロードマップ](../01-roadmaps/fullstack-roadmap.md)
 
-複数分野の知識を統合し、要件から検証までを体験する。詳細な課題は今後追加する。
+全9段階で同じタスク管理アプリを育てる。別々の開発課題ではなく、前段階の成果物を引き継ぐ連続したプロジェクトです。
 
-| 課題 | 主な技術 |
-| --- | --- |
-| [CLIタスク管理](01-task-cli/README.md) | 変数・関数・データ構造・ファイル操作・Git |
-| [ToDo Webアプリ](02-todo-web/README.md) | HTML/TypeScript・React・FastAPI・SQL・Docker |
-| [認証付き家計簿](03-expense-tracker/README.md) | 認証・認可・集計・DB設計・テスト |
-| [ECサイト](04-ecommerce/README.md) | 在庫・注文・トランザクション・設計 |
-| [データ分析基盤](05-data-pipeline/README.md) | Python・ETL・SQL・バッチ・ログ・再実行設計 |
+## 共通仕様と進め方
 
-成果物には要件、設計、実行手順、テスト結果、残課題を残す。公開用には架空データのみを使用し、外部サービス利用時は費用・権限・秘密情報の扱いを確認する。
+- [アプリケーション仕様](application-spec.md)
+- [学習ガイド](../01-roadmaps/learning-guide.md)
+
+## 各Stage
+
+| Stage | 追加するもの | 学習する技術 |
+| --- | --- | --- |
+| [01 CLIタスク管理](01-cli/README.md) | タスクの追加・一覧・完了・削除を端末から行えるようにする。 | Python・基本文法・データ構造・Git |
+| [02 データの永続化](02-persistence/README.md) | 既存CLIの操作を保ったまま、終了してもタスクが残るようにする。 | ファイル操作・SQL・PostgreSQL・DB設計 |
+| [03 REST APIの実装](03-rest-api/README.md) | 既存のタスク操作をHTTP経由で利用できるようにする。 | HTTP・REST・FastAPI・入力検証 |
+| [04 Web画面の追加](04-web-interface/README.md) | 端末ではなくブラウザから同じタスクを操作できるようにする。 | HTML・CSS・JavaScript・TypeScript・React |
+| [05 認証・認可](05-authentication/README.md) | 単一ユーザー向けのアプリを、個人ごとのタスク管理へ発展させる。 | セッションまたはトークン・パスワードハッシュ・権限管理 |
+| [06 プロジェクト・チーム管理と設計改善](06-project-management/README.md) | 個人タスク管理から、メンバーで利用するプロジェクト管理サービスへ発展させる。 | 要件定義・関係DB・責務分離・トランザクション |
+| [07 テストと品質保証](07-testing/README.md) | これまでの各段階で作った検証を整理し、継続的に変更できる品質を確保する。 | 単体・結合・E2E・回帰テスト |
+| [08 コンテナ化とデプロイ](08-deployment/README.md) | 同じアプリを再現性のある実行環境にまとめ、公開可能な構成にする。 | Docker・Compose・クラウド・TLS・秘密情報管理 |
+| [09 運用・継続改善](09-operations/README.md) | 完成したアプリを安全に維持し、更新・障害対応ができる状態にする。 | CI/CD・ログ・監視・バックアップ・性能 |
+
+各READMEは段階の概要・受入条件・参照教材です。講義、演習、解答は順次追加します。毎段階の終了時に動く成果物・テスト結果・実行手順を残します。
